@@ -1,0 +1,6 @@
+flask==3.0.2
+scikit-learn==1.4.1.post1
+pandas==2.2.1
+numpy==1.26.4
+requests==2.31.0
+beautifulsoup4==4.12.3

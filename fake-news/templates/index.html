@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='2') }}">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="app-card">
+            <header class="app-header">
+                <h1>Fake News Detection</h1>
+                <p>Analyze news articles using a machine learning model trained on real and fake news.</p>
+            </header>
+
+            <main>
+                <div class="tabs">
+                    <button type="button" class="tab-button active" data-tab="text">
+                        Text Input
+                    </button>
+                    <button type="button" class="tab-button" data-tab="url">
+                        URL Input
+                    </button>
+                </div>
+
+                <section class="tab-content">
+                    <div class="tab-panel active" data-panel="text">
+                        <label for="text-input" class="field-label">Article Text</label>
+                        <textarea id="text-input" rows="10" placeholder="Paste the news article text here..."></textarea>
+                    </div>
+
+                    <div class="tab-panel" data-panel="url">
+                        <label for="url-input" class="field-label">Article URL</label>
+                        <input id="url-input" type="url" placeholder="https://example.com/news-article">
+                        <p class="hint">The content of this URL will be fetched and analyzed.</p>
+                    </div>
+                </section>
+
+                <button type="button" id="analyze-btn" class="primary-button">
+                    <span class="btn-label">Analyze</span>
+                    <span class="btn-loader" aria-hidden="true"></span>
+                </button>
+
+                <div id="result" class="result-box">
+                    <div class="result-title">No analysis yet</div>
+                    <div class="result-body">
+                        Enter text or a URL and click Analyze.
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js', v='2') }}"></script>
+</body>
+</html>
